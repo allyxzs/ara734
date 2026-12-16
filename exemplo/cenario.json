@@ -1,0 +1,11 @@
+{
+  "usuarios": 120,
+  "ramp_seg": 20,
+  "duracao_seg": 60,
+  "think_ms": 800,
+  "servico_ms": 45,
+  "trabalhadores": 8,
+  "fila_max": 200,
+  "timeout_ms": 2000,
+  "seed": 734
+}
