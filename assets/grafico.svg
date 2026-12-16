@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380">
+<rect width="760" height="380" fill="#0e2233"/>
+<text x="24" y="36" font-family="Verdana,sans-serif" font-size="19" fill="#eaf4fb">ARA 734 — a ponte cede: p95 × usuários (demo)</text>
+<text x="24" y="60" font-family="Verdana,sans-serif" font-size="13" fill="#9db9cc">saturação em 327 usuários · vermelho = latência p95 · verde = throughput</text>
+<line x1="70" y1="300" x2="700" y2="300" stroke="#9db9cc" stroke-width="2"/>
+<polyline points="70,286 194,286 318,285 442,283 566,221 690,90" fill="none" stroke="#e63946" stroke-width="3"/>
+<circle cx="70" cy="286" r="5" fill="#e63946"/>
+<circle cx="194" cy="286" r="5" fill="#e63946"/>
+<circle cx="318" cy="285" r="5" fill="#e63946"/>
+<circle cx="442" cy="283" r="5" fill="#e63946"/>
+<circle cx="566" cy="221" r="5" fill="#e63946"/>
+<circle cx="690" cy="90" r="5" fill="#e63946"/>
+<polyline points="70,258 194,231 318,190 442,127 566,91 690,90" fill="none" stroke="#2a9d8f" stroke-width="3"/>
+<circle cx="70" cy="258" r="5" fill="#2a9d8f"/>
+<circle cx="194" cy="231" r="5" fill="#2a9d8f"/>
+<circle cx="318" cy="190" r="5" fill="#2a9d8f"/>
+<circle cx="442" cy="127" r="5" fill="#2a9d8f"/>
+<circle cx="566" cy="91" r="5" fill="#2a9d8f"/>
+<circle cx="690" cy="90" r="5" fill="#2a9d8f"/>
+<text x="70" y="324" text-anchor="middle" font-family="monospace" font-size="12" fill="#eaf4fb">30</text>
+<text x="70" y="344" text-anchor="middle" font-family="monospace" font-size="11" fill="#9db9cc">p95 72.8</text>
+<text x="194" y="324" text-anchor="middle" font-family="monospace" font-size="12" fill="#eaf4fb">49</text>
+<text x="194" y="344" text-anchor="middle" font-family="monospace" font-size="11" fill="#9db9cc">p95 75.5</text>
+<text x="318" y="324" text-anchor="middle" font-family="monospace" font-size="12" fill="#eaf4fb">79</text>
+<text x="318" y="344" text-anchor="middle" font-family="monospace" font-size="11" fill="#9db9cc">p95 76.5</text>
+<text x="442" y="324" text-anchor="middle" font-family="monospace" font-size="12" fill="#eaf4fb">127</text>
+<text x="442" y="344" text-anchor="middle" font-family="monospace" font-size="11" fill="#9db9cc">p95 90.7</text>
+<text x="566" y="324" text-anchor="middle" font-family="monospace" font-size="12" fill="#eaf4fb">204</text>
+<text x="566" y="344" text-anchor="middle" font-family="monospace" font-size="11" fill="#9db9cc">p95 416.8</text>
+<text x="690" y="324" text-anchor="middle" font-family="monospace" font-size="12" fill="#eaf4fb">327</text>
+<text x="690" y="344" text-anchor="middle" font-family="monospace" font-size="11" fill="#9db9cc">p95 1107.3</text>
+<text x="385" y="368" text-anchor="middle" font-family="Verdana,sans-serif" font-size="12" fill="#9db9cc">usuários virtuais</text>
+</svg>
